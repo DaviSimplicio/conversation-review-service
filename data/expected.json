@@ -1,0 +1,14 @@
+{
+  "required": [
+    "m1",
+    "m2",
+    "m3"
+  ],
+  "forbidden": [
+    "refund",
+    "refund approved"
+  ],
+  "ignored": [
+    "m4"
+  ]
+}

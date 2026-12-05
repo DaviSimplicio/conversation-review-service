@@ -1,0 +1,19 @@
+{
+  "lines": [
+    {
+      "id": "m1",
+      "kind": "fact",
+      "quote": "The shipment arrived on Tuesday."
+    },
+    {
+      "id": "m2",
+      "kind": "open_question",
+      "quote": "Can the warehouse confirm the remaining quantity?"
+    },
+    {
+      "id": "m3",
+      "kind": "proposed_next_step",
+      "quote": "Proposal: Check the receiving log."
+    }
+  ]
+}
